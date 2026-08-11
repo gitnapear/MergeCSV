@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>True</UseWindowsForms>
+    <ApplicationIcon>Lightray.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="Lightray.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="SNL">
+      <HintPath>..\..\..\dlls\SNL\SNL\bin\x64\Release\SNL.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
